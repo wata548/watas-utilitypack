@@ -24,7 +24,7 @@ namespace CSVData {
                 EditorUserSettings.SetConfigValue("CSV_EnvPath", ".env");
             if(String.IsNullOrEmpty(EditorUserSettings.GetConfigValue("CSV_SavePath")))
                 EditorUserSettings.SetConfigValue("CSV_SavePath", "Resources");
-            window._targetSheet = EditorUserSettings.GetConfigValue("CSV_TargetSheet")
+            window._targetSheet = (EditorUserSettings.GetConfigValue("CSV_TargetSheet") ?? "")
                 .Split(',')
                 .ToList();
         }

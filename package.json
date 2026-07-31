@@ -12,12 +12,5 @@
   "author": {
     "name": "Wata",
     "email": "watashimokia@gmail.com"
-  },
-  "samples": [
-    {
-      "displayName": "intermediate samples",
-      "description": "show selectable ui, lang",
-      "path": "Samples~"
-    }
-  ]
+  }
 }

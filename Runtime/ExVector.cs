@@ -1,8 +1,19 @@
 using UnityEngine;
+using System;
 
 namespace Extension {
     public static class ExVector {
         #region Operator
+
+        public static Vector3 Map(this Vector3 pLhs, Func<float, float> pFunc) =>
+            new(pFunc(pLhs.x), pFunc(pLhs.y), pFunc(pLhs.z));
+        public static Vector2 Map(this Vector2 pLhs, Func<float, float> pFunc) =>
+            new(pFunc(pLhs.x), pFunc(pLhs.y));
+        public static Vector3Int Map(this Vector3Int pLhs, Func<int, int> pFunc) =>
+            new(pFunc(pLhs.x), pFunc(pLhs.y), pFunc(pLhs.z));
+        public static Vector2Int Map(this Vector2Int pLhs, Func<int, int> pFunc) =>
+            new(pFunc(pLhs.x), pFunc(pLhs.y));
+        
         //Default operators
         public static Vector2 Multiple(this Vector2Int pLhs, float pRhs) =>
             new(pLhs.x * pRhs, pLhs.y * pRhs);
